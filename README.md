@@ -1,5 +1,17 @@
 # 💫 About Me:
-Hi, I’m Moyahabo Thabang Rantoka, a software engineer and full-stack developer based in Pretoria, South Africa.<br><br>During my one-year internship at MMS Africa, I built Angular and TypeScript interfaces, integrated PHP REST APIs with MySQL, and implemented input validation and role-based access. I also supported deployments on Linux and Apache.<br><br>One of my recent projects is [TaskPilot AI](https://github.com/ThabangRantoka/TaskPilot-AI), an AI-powered task organiser built with Angular, Node.js, Express, SQLite, and Google Gemini.<br><br>I’m open to junior software engineering and full-stack developer roles.<br><br>[Portfolio](https://thabangrantoka.github.io/thabang-portfolio/) | [LinkedIn](https://www.linkedin.com/in/moyahabo-thabang-rantoka-95a036275/)
+Hi, I’m Moyahabo Thabang Rantoka, a junior software engineer and full-stack developer based in Pretoria, South Africa.
+
+During my one-year software development internship at **MMS Africa**, I built [Program Manager](https://github.com/ThabangRantoka/Program-Manager-Web-Application), a web application for managing TV schedules.
+
+- Built an Angular and TypeScript frontend connected to a PHP REST API and MySQL database. Users could add, edit, search, and filter programmes based on their permissions.
+- Implemented login and role-based access for viewers, schedulers, and administrators. Added input validation, login rate limiting, and audit logging.
+- Deployed the application to a Linux server running Apache. I checked file permissions, backed up the database, and tested the live application after deployment.
+
+I also built [TaskPilot AI](https://github.com/ThabangRantoka/TaskPilot-AI), a personal organiser that turns meeting notes into action items you can review and track. It uses Angular, Node.js, Express, SQLite, and Google Gemini.
+
+I’m open to junior software engineering and full-stack developer roles.
+
+[Portfolio](https://thabangrantoka.github.io/thabang-portfolio/) | [LinkedIn](https://www.linkedin.com/in/moyahabo-thabang-rantoka-95a036275/)<br><br>I’m open to junior software engineering and full-stack developer roles.<br><br>[Portfolio](https://thabangrantoka.github.io/thabang-portfolio/) | [LinkedIn](https://www.linkedin.com/in/moyahabo-thabang-rantoka-95a036275/)
 
 
 ## 🌐 Socials:
